@@ -1,0 +1,9 @@
+{
+  "dashboard": {
+    "slots": 999999,
+    "created_at": 1798545234.9460225,
+    "expires_at": 4102444800,
+    "accounts": [],
+    "_expired_flag": false
+  }
+}
